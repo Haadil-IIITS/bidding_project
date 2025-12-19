@@ -1,4 +1,3 @@
-
 import art
 print(art.logo)
 bid=dict()
